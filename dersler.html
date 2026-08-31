@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="tr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>TutorPro - Dersler</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="tutorpro.css" rel="stylesheet">
+<style>
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest dark:bg-inverse-surface border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none docked full-width top-0 sticky z-40 transition-all duration-200">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-inverse-primary tracking-tight">
+                TutorPro
+            </div>
+<nav class="hidden md:flex space-x-gutter items-center">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors" href="index.html">Ana Sayfa</a>
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary pb-1" href="#">Dersler</a>
+
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors" href="iletisim.html">İletişim</a>
+</nav>
+
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-gutter py-margin-desktop">
+<!-- Header Section -->
+<div class="text-center mb-16">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-stack-md">Uzman Özel Ders Desteği</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Akademik potansiyelinizi tam olarak ortaya çıkarmak için tasarlanmış Fen, Türkçe ve Matematik alanlarında kapsamlı özel dersler. Müfredatımızı incelemek için aşağıdan bir ders seçin.
+            </p>
+</div>
+<!-- Subject Tabs -->
+<div class="flex flex-wrap justify-center gap-stack-sm mb-12">
+<button class="tab-btn px-6 py-3 rounded-full font-label-md text-label-md border-2 hover:bg-primary-container hover:text-on-primary-container transition-all active bg-primary-fixed text-on-primary-fixed border-primary" id="btn-fen" onclick="switchTab('fen')">
+                Fen
+            </button>
+<button class="tab-btn px-6 py-3 rounded-full font-label-md text-label-md border-2 hover:border-primary hover:text-primary transition-all border-outline text-on-surface-variant" id="btn-turkce" onclick="switchTab('turkce')">
+                Türkçe
+            </button>
+<button class="tab-btn px-6 py-3 rounded-full font-label-md text-label-md border-2 hover:border-primary hover:text-primary transition-all border-outline text-on-surface-variant" id="btn-matematik" onclick="switchTab('matematik')">
+                Matematik
+            </button>
+</div>
+<!-- Tab Content: Fen -->
+<div class="tab-content active" id="content-fen">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="space-y-stack-lg">
+<div>
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-tertiary-container text-on-tertiary-container mb-stack-sm">
+<span class="material-symbols-outlined" data-icon="science">science</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Doğal Dünyayı Keşfedin</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-sm">
+                            Fen müfredatımız, evrenimizi yöneten temel ilkeleri kapsar. En küçük hücrelerden karmaşık fiziksel kuvvetlere kadar geniş bir yelpazede eğitim veriyoruz.
+                        </p>
+</div>
+<ul class="space-y-stack-md">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="biotech">biotech</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Biyoloji</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Hücre yapıları, genetik ve ekosistemler.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="architecture">architecture</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Fizik</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Mekanik, termodinamik ve elektromanyetizma.</p>
+</div>
+</li>
+</ul>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-8 py-3 rounded-lg hover:bg-secondary-container hover:text-on-secondary-container transition-colors shadow-md hover:shadow-lg">
+                        Ders Al
+                    </button>
+</div>
+<div class="relative rounded-2xl overflow-hidden shadow-xl h-80 sm:h-[420px] lg:h-[560px] group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="A brightly lit, modern science laboratory setting for a private tutoring session." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY1TgzvNJOFoQs49oyJ5rdLzBz-xYdYPRr7vamKH0w0dXa1GrdZLt9OzoG4JL7Cf7dSokQUQ0P4v-zzjrgIgUME7EUI0ehP6gZ3E0xNRQRFxy4WkYkAkgGZrPJEjXcFV7tYJ4zmhVkeMTF0SvsR-FoESVQwHJdu4sRBVbX43byfbFxePloJnkQlubWI8SZyoy2o2YCJD1rGut6c0M3Az6IyxBJlfi4so-o1fwKNd0FsXm5fKyYLBVs">
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary/70 via-tertiary/0 to-transparent"></div>
+<div class="absolute left-4 right-4 bottom-4 sm:left-6 sm:right-6 sm:bottom-6 flex items-center justify-between gap-3">
+<span class="inline-flex items-center gap-2 rounded-full bg-surface-container-lowest/95 backdrop-blur px-4 py-2 shadow-md">
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="biotech">biotech</span>
+<span class="font-label-md text-label-md text-on-surface">Laboratuvar Odaklı Anlatım</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab Content: Turkce -->
+<div class="tab-content" id="content-turkce">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="relative rounded-2xl overflow-hidden shadow-xl h-80 sm:h-[420px] lg:h-[560px] order-2 md:order-1 group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="A cozy, inspiring reading nook for a Turkish language and literature tutoring session." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7k5tb2SqSGyFB4eLWc1IgXi2I7o3LK5nzdZq1K-shlM8MNfdNpL2EXWzNxklIlsZzhWNzbBQq_UQ3MV0khAgSj5pGzMLcASqTI_yFvWvVLYvReb2CXy2a1KY58rd5AVIjYIptWfYe2fsAOkr3ND7ysMYpiCtSrqfH4EGzqSGiJMO4WxgNN6dxI_t4rrMInY_31RJOdCq9vifVY5TgqCL8x4QxF1xsDnh42ma-DAxfzSeh5OD3DvNd">
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary/70 via-tertiary/0 to-transparent"></div>
+<div class="absolute left-4 right-4 bottom-4 sm:left-6 sm:right-6 sm:bottom-6 flex items-center justify-between gap-3">
+<span class="inline-flex items-center gap-2 rounded-full bg-surface-container-lowest/95 backdrop-blur px-4 py-2 shadow-md">
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="auto_stories">auto_stories</span>
+<span class="font-label-md text-label-md text-on-surface">Okuma ve Anlatım Atölyesi</span>
+</span>
+</div>
+</div>
+<div class="space-y-stack-lg order-1 md:order-2">
+<div>
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-tertiary-container text-on-tertiary-container mb-stack-sm">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Türkçe Özel Ders ve Eğitim Desteği</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-sm">
+                            Her öğrencinin öğrenme biçimi, seviyesi ve ihtiyaçları farklıdır. Bu nedenle derslerimizi öğrencinin bireysel ihtiyaçlarını merkeze alarak planlıyor, anlayarak öğrenmeyi ve kalıcı başarıyı hedefliyoruz. İlkokuldan lise düzeyine kadar Türkçe ve Türk Dili ve Edebiyatı özel dersleri veriyor; Türkiye Yüzyılı Maarif Modeli'ne uygun çalışmalarla öğrencilerin akademik ve beceri temelli gelişimlerini destekliyoruz.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-sm">
+                            İlkokul öğrencileri için ilk okuma-yazma, akıcı okuma, okuduğunu anlama ve yazma becerilerini geliştirmeye yönelik birebir çalışmalar gerçekleştiriyoruz. Sınav gruplarında ise LGS, TYT ve AYT hazırlığı, konu eksiklerinin tamamlanması, paragraf ve yeni nesil soru çözüm teknikleri, deneme analizi ve düzenli soru takibi üzerine çalışıyoruz.
+                        </p>
+</div>
+<ul class="space-y-stack-md">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="menu_book">menu_book</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Paragraf ve Okuduğunu Anlama</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Sözcükte ve cümlede anlam çalışmaları.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="spellcheck">spellcheck</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Dil Bilgisi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Yazım kuralları ve noktalama.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="auto_stories">auto_stories</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Yeni Nesil Soru Çözümü</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Eksik konu tamamlama, soru çözme hızı ve sınav stratejileri.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="fact_check">fact_check</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Takip ve Bilgilendirme</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Düzenli ödev ve çalışma takibi, veliyi düzenli bilgilendirme.</p>
+</div>
+</li>
+</ul>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Öğrencinin hedeflerine ulaşabilmesi için yalnızca ders anlatmakla kalmıyor; kişiye özel çalışma programı, haftalık takip, ödevlendirme ve motivasyon desteği ile eğitim sürecini bir bütün olarak ele alıyoruz.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            🎯 Hedefimiz; Türkçeyi sadece öğrenen değil, doğru anlayan, yorumlayan, sorgulayan ve kendini etkili ifade edebilen öğrenciler yetiştirmek. Birebir eğitimle, öğrencinin ihtiyacına özel ve planlı bir öğrenme süreci için iletişime geçebilirsiniz.
+                        </p>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-8 py-3 rounded-lg hover:bg-secondary-container hover:text-on-secondary-container transition-colors shadow-md hover:shadow-lg">
+                        Ders Al
+                    </button>
+</div>
+</div>
+</div>
+<!-- Tab Content: Matematik -->
+<div class="tab-content" id="content-matematik">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="space-y-stack-lg">
+<div>
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-tertiary-container text-on-tertiary-container mb-stack-sm">
+<span class="material-symbols-outlined" data-icon="calculate">calculate</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Matematik Özel Ders ve Eğitim Desteği</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-sm">
+                            Matematik, ezberlenecek kurallar ya da formül listelerinden ibaret bir ders değildir. Matematik bir düşünme biçimi, sebep sonuç ilişkisi ve mantık kurgusundan oluşan bir derstir. Her öğrencinin öğrenme biçimi, seviyesi ve ihtiyaçları farklıdır. Bu yüzden derslerimizi kalıp ifadeleri tekrarlatarak değil işin nedenini ve nasılını açıklayarak ispat ve mantık çerçevesinde planlıyoruz.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-sm">
+                            5. sınıftan 12. sınıfa kadar tüm seviyelerde matematik dersleri veriyor, Türkiye Yüzyılı Maarif Modeli'ne tam uyumlu, beceri temelli ve akademik altyapıyı güçlendiren bir eğitim süreci yürütüyoruz.
+                        </p>
+</div>
+<ul class="space-y-stack-md">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="function">function</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ortaokul Grubu (5, 6, 7, 8. Sınıf / LGS)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Matematikteki soyut kavramları somutlaştırarak işlem becerilerini mantıksal temellere oturtuyoruz. LGS sürecinde ezberci değil okuduğunu anlayan, akıl yürüten ve yeni nesil/beceri temelli soruları analiz edebilen bir yaklaşım kazandırmayı hedefliyoruz.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="architecture">architecture</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Lise Grubu (9, 10, 11, 12. Sınıf / TYT-AYT)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Her bir konunun arka planında yatan mantık ve ispat adımlarını kavratarak formül ezberlemek yerine o formülün sebep ve sonucunu araştıran bir yöntemle ilerliyoruz. Aynı zamanda zaman yönetimi ve sınav stratejileri üzerinde derinleşiyoruz.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1" data-icon="fact_check">fact_check</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Derslerimizde</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Mantık, sebep-sonuç ve ispat odaklı konu anlatımı; yeni nesil ve beceri temelli soru çözme yaklaşımları; öğrenciye özel kişiselleştirilmiş haftalık çalışma planı; düzenli ödev ve çalışma takibi; şeffaf ve düzenli veli bilgilendirmesi.</p>
+</div>
+</li>
+</ul>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Hedefimiz sadece soru çözen değil; matematiğin mantığını kavrayan, sorgulayan, karşılaştığı çeşitli hayat problemlerinde akıl yürüterek çözümler geliştiren ve özgüven kazanan öğrenciler yetiştirmektir.
+                        </p>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-8 py-3 rounded-lg hover:bg-secondary-container hover:text-on-secondary-container transition-colors shadow-md hover:shadow-lg">
+                        Ders Al
+                    </button>
+</div>
+<div class="relative rounded-2xl overflow-hidden shadow-xl h-80 sm:h-[420px] lg:h-[560px] group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="A modern, minimalist desk setup for a mathematics tutoring session." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8CcdTbDysJ5OmhPUBMm85uNRo8qu8aIKY8_R3hbWnUAFWJW3ehNQiNves5FNL0HkTqOvg25RPj1PSnwXe5ftm97hkfehva0gaeKyRHI8iAayGD6bMoILsUfC1uEpW_7_ShrMLCc8FhayEsVR0tYQ2e7inFR_ZPTEsK9AO7q-vau1T81NnRPWXr1-CPGIwqsx2WrwxYBx1GtzSpvwvwuVksx32kL53UGDC9p7eq4JwdTuHqu-5CO_5">
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary/70 via-tertiary/0 to-transparent"></div>
+<div class="absolute left-4 right-4 bottom-4 sm:left-6 sm:right-6 sm:bottom-6 flex items-center justify-between gap-3">
+<span class="inline-flex items-center gap-2 rounded-full bg-surface-container-lowest/95 backdrop-blur px-4 py-2 shadow-md">
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="function">function</span>
+<span class="font-label-md text-label-md text-on-surface">Mantık ve İspat Temelli</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-inverse-surface flex flex-col md:flex-row justify-between items-start px-gutter py-stack-lg w-full max-w-container-max mx-auto flat no shadows">
+<div class="mb-stack-md md:mb-0">
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface dark:text-inverse-on-surface mb-stack-sm">
+                TutorPro
+            </div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+                © 2024 TutorPro Excellence. Tüm hakları saklıdır.
+            </p>
+</div>
+<div class="flex flex-wrap gap-x-gutter gap-y-stack-sm">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:underline text-primary transition-opacity hover:opacity-80" href="#">Site Haritası</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:underline text-primary transition-opacity hover:opacity-80" href="#">Gizlilik Politikası</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:underline text-primary transition-opacity hover:opacity-80" href="#">Kullanım Şartları</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:underline text-primary transition-opacity hover:opacity-80" href="#">SSS</a>
+</div>
+</footer>
+<!-- BottomNavBar (WhatsApp / Chat FAB) -->
+<a class="fixed bottom-8 right-8 z-50 flex items-center justify-center cursor-pointer active:scale-90 shadow-md hover:shadow-lg rounded-full w-14 h-14 bg-secondary dark:bg-secondary-fixed hover:scale-110 transition-transform" href="https://wa.me/905551234567" target="_blank" title="WhatsApp ile İletişime Geçin">
+<svg class="text-on-secondary dark:text-on-secondary-fixed" fill="currentColor" height="28" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347z"></path>
+<path d="M12.017 2C6.494 2 2.017 6.477 2.017 12c0 1.803.474 3.55 1.373 5.084L2 22l5.093-1.334A9.94 9.94 0 0 0 12.017 22C17.54 22 22.017 17.523 22.017 12S17.54 2 12.017 2zm0 18.163a8.13 8.13 0 0 1-4.146-1.135l-.297-.176-3.017.79.805-2.94-.194-.302a8.11 8.11 0 0 1-1.245-4.4c0-4.49 3.653-8.143 8.147-8.143 4.494 0 8.147 3.653 8.147 8.143 0 4.49-3.653 8.163-8.147 8.163z"></path>
+</svg>
+</a>
+<script>
+        function switchTab(tabId) {
+            // Hide all contents
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            // Reset all buttons
+            document.querySelectorAll('.tab-btn').forEach(el => {
+                el.classList.remove('bg-primary-fixed', 'text-on-primary-fixed', 'border-primary', 'text-primary');
+                el.classList.add('border-outline', 'text-on-surface-variant');
+            });
+
+            // Show selected content
+            document.getElementById('content-' + tabId).classList.add('active');
+            
+            // Style selected button
+            const activeBtn = document.getElementById('btn-' + tabId);
+            activeBtn.classList.remove('border-outline', 'text-on-surface-variant');
+            activeBtn.classList.add('bg-primary-fixed', 'text-on-primary-fixed', 'border-primary');
+        }
+    </script>
+
+
+</body></html>

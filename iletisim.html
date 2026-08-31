@@ -1,0 +1,158 @@
+<!DOCTYPE html><html lang="tr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>TutorPro - İletişim</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="tutorpro.css" rel="stylesheet">
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest dark:bg-inverse-surface border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none w-full sticky top-0 z-50">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<!-- Brand -->
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-inverse-primary">
+                TutorPro
+            </div>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex gap-6 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors transition-all duration-200 active:scale-95" href="index.html">Ana Sayfa</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors transition-all duration-200 active:scale-95" href="dersler.html">Dersler</a>
+
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary pb-1 transition-all duration-200 active:scale-95" href="iletisim.html">İletişim</a>
+</nav>
+<!-- Trailing Action -->
+
+<!-- Mobile Menu Icon (Placeholder) -->
+<button class="md:hidden text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col gap-12 md:gap-24">
+<!-- Hero Section -->
+<section class="text-center max-w-2xl mx-auto space-y-stack-sm">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary">Bizimle İletişime Geçin</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Dersler hakkında bilgi almak veya randevu oluşturmak için formu doldurabilirsiniz.</p>
+</section>
+<!-- Contact Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16">
+<!-- Contact Form -->
+<div class="bg-surface-container-lowest rounded-xl p-8 border border-surface-variant shadow-[0_4px_20px_rgba(0,0,0,0.04)]">
+<form class="space-y-stack-md flex flex-col">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface" for="name">İsim Soyisim</label>
+<input class="rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all text-body-md text-on-surface placeholder-on-surface-variant" id="name" placeholder="Adınız Soyadınız" type="text">
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface" for="email">E-posta Adresi</label>
+<input class="rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all text-body-md text-on-surface placeholder-on-surface-variant" id="email" placeholder="ornek@email.com" type="email">
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface" for="subject">Konu</label>
+<input class="rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all text-body-md text-on-surface placeholder-on-surface-variant" id="subject" placeholder="Mesajınızın konusu" type="text">
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface" for="message">Mesajınız</label>
+<textarea class="rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all text-body-md text-on-surface placeholder-on-surface-variant resize-none" id="message" placeholder="Size nasıl yardımcı olabiliriz?" rows="5"></textarea>
+</div>
+<button class="bg-primary hover:bg-primary-fixed-dim text-on-primary font-label-md text-label-md py-3 px-6 rounded-lg shadow-sm hover:shadow-md transition-all active:scale-[0.98] mt-4 self-start" type="submit">
+                        Mesajı Gönder
+                    </button>
+</form>
+</div>
+<!-- Contact Info & Map -->
+<div class="flex flex-col gap-stack-lg">
+<!-- Info Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-stack-md">
+<!-- Address -->
+<div class="bg-surface-container-low rounded-xl p-6 border border-surface-variant flex flex-col gap-4">
+<div class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Adres</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Eğitim Mah. Öğretmenler Sok. No:12 D:4 Kadıköy / İstanbul</p>
+</div>
+</div>
+<!-- Phone -->
+<div class="bg-surface-container-low rounded-xl p-6 border border-surface-variant flex flex-col gap-4">
+<div class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Telefon</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">+90 (555) 123 45 67</p>
+</div>
+</div>
+<!-- Email -->
+<div class="bg-surface-container-low rounded-xl p-6 border border-surface-variant flex flex-col gap-4">
+<div class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mail</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">E-posta</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">iletisim@tutorpro.com.tr</p>
+</div>
+</div>
+<!-- Socials -->
+<div class="bg-surface-container-low rounded-xl p-6 border border-surface-variant flex flex-col gap-4">
+<div class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">share</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sosyal Medya</h3>
+<div class="flex gap-4 mt-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">camera_alt</span> <!-- Placeholder for IG -->
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">work</span> <!-- Placeholder for LI -->
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="w-full h-64 rounded-xl overflow-hidden border border-surface-variant shadow-[0_4px_20px_rgba(0,0,0,0.04)] relative">
+<!-- Map Image -->
+<div class="bg-cover bg-center w-full h-full absolute inset-0" data-alt="A modern, clean digital map interface showing the Kadıköy district of Istanbul, Turkey. The map uses a light-mode color palette with soft greys for streets and pale blues for water, accented by a distinct, vibrant primary blue location pin marker indicating the tutoring center's location. The style is minimalist and highly professional, fitting a premium educational platform." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDyz1Nxeh0ncFPWh-tCHR4lpI5aABYhD2684tFOrnqjlC8m8QlWPxtf4-JYuDCVLsysKK5VzV28pEfhD6AnS6tUJrmFzLtw5Kdl-81UoHSZPqnOwEbrwhaSegh_lCqLkbmZ7PZqvJfErRUPbAfsqg5IZAcor5ahtKUuI-bQEdaAWQ49jHgOH_cUuK0hQjkjw1VsW8CBnbNq0VqKZ8fZogMzYaLxqh30w-NMlPe2kqsIFXhneJn4P733')"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (WhatsApp) -->
+<a aria-label="WhatsApp ile İletişime Geçin" class="bg-secondary dark:bg-secondary-fixed rounded-full w-14 h-14 shadow-md hover:shadow-lg fixed bottom-8 right-8 z-50 flex items-center justify-center cursor-pointer active:scale-90 transition-transform hover:scale-110" href="https://wa.me/905551234567" target="_blank" title="WhatsApp ile İletişime Geçin">
+<svg class="text-on-secondary dark:text-on-secondary-fixed" fill="currentColor" height="28" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347z"></path>
+<path d="M12.017 2C6.494 2 2.017 6.477 2.017 12c0 1.803.474 3.55 1.373 5.084L2 22l5.093-1.334A9.94 9.94 0 0 0 12.017 22C17.54 22 22.017 17.523 22.017 12S17.54 2 12.017 2zm0 18.163a8.13 8.13 0 0 1-4.146-1.135l-.297-.176-3.017.79.805-2.94-.194-.302a8.11 8.11 0 0 1-1.245-4.4c0-4.49 3.653-8.143 8.147-8.143 4.494 0 8.147 3.653 8.147 8.143 0 4.49-3.653 8.163-8.147 8.163z"></path>
+</svg>
+</a>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-inverse-surface w-full mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-start px-gutter py-stack-lg w-full max-w-container-max mx-auto">
+<!-- Brand & Copyright -->
+<div class="flex flex-col gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface dark:text-inverse-on-surface">
+                    TutorPro
+                </span>
+<span class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+                    © 2024 TutorPro Excellence. Tüm hakları saklıdır.
+                </span>
+</div>
+<!-- Footer Links -->
+<div class="flex flex-col md:flex-row gap-4 mt-6 md:mt-0">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary transition-opacity hover:opacity-80" href="#">Site Haritası</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary transition-opacity hover:opacity-80" href="#">Gizlilik Politikası</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary transition-opacity hover:opacity-80" href="#">Kullanım Şartları</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary transition-opacity hover:opacity-80" href="#">SSS</a>
+</div>
+</div>
+</footer>
+
+
+</body></html>

@@ -1,1 +1,181 @@
+<!DOCTYPE html><html class="light" lang="tr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>TutorPro - Başarıya Giden Yolda Size Özel Rehberlik</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS (production build) -->
+<link href="tutorpro.css" rel="stylesheet">
+<style>
+        /* Base styles to enforce config fonts */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopNavBar Component (Desktop/Tablet Focus) -->
+<header class="bg-surface-container-lowest text-primary font-label-md text-label-md docked full-width top-0 sticky border-b border-outline-variant shadow-sm z-40 hidden md:block">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">TutorPro</div>
+<nav class="flex space-x-gutter">
+<a class="text-primary border-b-2 border-primary pb-1 transition-colors" href="index.html">Ana Sayfa</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="dersler.html">Dersler</a>
 
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="iletisim.html">İletişim</a>
+</nav>
+
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col gap-20">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center min-h-[60vh]">
+<div class="flex flex-col gap-stack-md order-2 md:order-1">
+<div class="inline-block px-3 py-1 bg-surface-container-low text-primary rounded-full font-label-sm text-label-sm w-max mb-2">
+                    Profesyonel Özel Ders
+                </div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+                    Başarıya Giden Yolda Size Özel Rehberlik
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Fen, Türkçe ve Matematik derslerinde uzman desteği ile hedeflerinize ulaşın. 5. sınıftan LGS, TYT ve AYT'ye kadar her seviyede, kişiselleştirilmiş çalışma programlarıyla potansiyelinizi keşfedin.
+                </p>
+<div class="flex flex-wrap gap-stack-sm mt-4">
+<a class="bg-secondary text-on-secondary rounded-lg px-6 py-3 font-label-md shadow-sm hover:shadow-md transition-all duration-200 active:scale-95 inline-block" href="dersler.html">
+                        Ders Almaya Başla
+                    </a>
+<button class="border border-outline text-tertiary rounded-lg px-6 py-3 font-label-md hover:bg-surface-container-low transition-all duration-200 active:scale-95 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+                        Tanıtım Videosu
+                    </button>
+</div>
+</div>
+<div class="order-1 md:order-2 relative w-full h-[400px] md:h-[500px] rounded-xl overflow-hidden shadow-sm border border-surface-variant">
+<img alt="Özel ders öğretmeni" class="absolute inset-0 w-full h-full object-cover rounded-xl" data-alt="A professional and welcoming portrait of an experienced private tutor sitting at a clean, well-lit modern desk. They are smiling warmly and looking towards the camera, holding a pen over an open notebook. The setting is bright and spacious, characterized by a modern minimalist aesthetic with soft natural light streaming in from a large window. The color palette emphasizes clean whites, soft grays, and touches of trustworthy blue, conveying academic excellence and reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW4HNHx7EJS9aoHBZivy6GVG3IWD7QNLvMA3mDH7D0gyCeNrt2fqObEtehtlyTVJVVgEfI2K1lzANsIDoFI8rHoK-Rd-2HYsPP0YYvHAQpf9s_B4A69Islv0MuO8CtN0Aazv3NxJ39f2Xqz-lj1fnapsl7M7tvCEtWNtFeAw99wnvcnxwGFXw_9QHGPC7jWMJAhi-K_sNJi-8mxtdNBCIPf8DjRjcrLfnrud1cKQY_GlrKEIl9NMN2">
+<!-- Decorative gradient overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent"></div>
+</div>
+</section>
+<!-- Services Overview (Bento Grid Style) -->
+<section class="flex flex-col gap-stack-lg">
+<div class="text-center max-w-2xl mx-auto">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Uzmanlık Alanlarımız</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Her öğrencinin öğrenme stiline uygun, hedefe yönelik özel ders programları.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Math Card -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col gap-stack-md group">
+<div class="w-12 h-12 bg-primary-fixed text-on-primary-fixed rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calculate</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Matematik</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+                        Ezber yerine mantık ve ispat odaklı anlatımla, 5. sınıftan 12. sınıfa (LGS/TYT-AYT) kadar analitik düşünme becerinizi geliştirin.
+                    </p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-1 group-hover:underline w-max" href="dersler.html">
+                        Detaylı İncele <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Science Card -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col gap-stack-md group">
+<div class="w-12 h-12 bg-secondary-fixed text-on-secondary-fixed rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">science</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Fen Bilimleri</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+                        Fizik, Kimya ve Biyoloji derslerinde doğanın kurallarını anlayarak, hücreden evrene uzanan konularda başarınızı artırın.
+                    </p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-1 group-hover:underline w-max" href="dersler.html">
+                        Detaylı İncele <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Turkish Card -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col gap-stack-md group">
+<div class="w-12 h-12 bg-tertiary-fixed text-on-tertiary-fixed rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Türkçe &amp; Edebiyat</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+                        Okuduğunu anlama, dil bilgisi ve yazım kurallarından LGS ile TYT-AYT paragraf tekniklerine kadar eksiklerinizi birebir tamamlayın.
+                    </p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-1 group-hover:underline w-max" href="dersler.html">
+                        Detaylı İncele <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="flex flex-col gap-stack-lg bg-surface-container-low rounded-xl p-margin-mobile md:p-margin-desktop my-stack-lg border border-surface-variant">
+<h2 class="font-headline-md text-headline-md text-on-surface text-center mb-4">Öğrenci ve Veli Yorumları</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-lowest rounded-lg p-6 shadow-sm flex flex-col gap-4 relative">
+<span class="material-symbols-outlined absolute top-4 right-6 text-surface-variant text-4xl">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface-variant italic relative z-10">
+                        "Matematik derslerine olan korkumu yendim. Sınav notlarımda inanılmaz bir artış oldu. Kesinlikle tavsiye ediyorum."
+                    </p>
+<div class="flex items-center gap-3 mt-auto">
+<div class="w-10 h-10 rounded-full bg-primary-fixed-dim flex items-center justify-center text-on-primary-fixed font-label-md">
+                            AY
+                        </div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Ayşe Y.</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">11. Sınıf Öğrencisi</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-6 shadow-sm flex flex-col gap-4 relative">
+<span class="material-symbols-outlined absolute top-4 right-6 text-surface-variant text-4xl">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface-variant italic relative z-10">
+                        "Oğlumun fen bilimleri dersine olan ilgisi arttı. Düzenli takip ve bilgilendirme sayesinde veli olarak içim çok rahat."
+                    </p>
+<div class="flex items-center gap-3 mt-auto">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed-dim flex items-center justify-center text-on-secondary-fixed font-label-md">
+                            MK
+                        </div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Murat K.</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Öğrenci Velisi</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container text-primary font-body-md text-body-md full-width mt-auto border-t border-surface-variant">
+<div class="flex flex-col md:flex-row justify-between items-start px-gutter py-stack-lg w-full max-w-container-max mx-auto gap-stack-lg">
+<div class="flex flex-col gap-2">
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface">TutorPro</div>
+<p class="text-on-surface-variant text-sm max-w-xs mt-2">Başarıya giden yolda güvenilir ve profesyonel rehberiniz.</p>
+</div>
+<nav class="flex flex-wrap gap-x-8 gap-y-4">
+<a class="text-on-surface-variant hover:underline text-primary transition-opacity hover:opacity-80" href="#">Site Haritası</a>
+<a class="text-on-surface-variant hover:underline text-primary transition-opacity hover:opacity-80" href="#">Gizlilik Politikası</a>
+<a class="text-on-surface-variant hover:underline text-primary transition-opacity hover:opacity-80" href="#">Kullanım Şartları</a>
+<a class="text-on-surface-variant hover:underline text-primary transition-opacity hover:opacity-80" href="#">SSS</a>
+</nav>
+</div>
+<div class="border-t border-surface-variant px-gutter py-4 w-full max-w-container-max mx-auto text-center md:text-left text-on-surface-variant text-sm">
+            © 2024 TutorPro Excellence. Tüm hakları saklıdır.
+        </div>
+</footer>
+<!-- BottomNavBar (Acting as contextual Floating WhatsApp Action) -->
+<a class="bg-secondary text-on-secondary font-label-sm text-label-sm rounded-full w-14 h-14 shadow-md hover:shadow-lg hover:scale-110 transition-transform fixed bottom-8 right-8 z-50 flex items-center justify-center cursor-pointer active:scale-90 group" href="https://wa.me/905551234567" target="_blank" title="WhatsApp ile İletişime Geçin">
+<svg fill="currentColor" height="28" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347z"></path>
+<path d="M12.017 2C6.494 2 2.017 6.477 2.017 12c0 1.803.474 3.55 1.373 5.084L2 22l5.093-1.334A9.94 9.94 0 0 0 12.017 22C17.54 22 22.017 17.523 22.017 12S17.54 2 12.017 2zm0 18.163a8.13 8.13 0 0 1-4.146-1.135l-.297-.176-3.017.79.805-2.94-.194-.302a8.11 8.11 0 0 1-1.245-4.4c0-4.49 3.653-8.143 8.147-8.143 4.494 0 8.147 3.653 8.147 8.143 0 4.49-3.653 8.163-8.147 8.163z"></path>
+</svg>
+<!-- Optional hover label for clarity -->
+<span class="absolute right-full mr-4 bg-surface-container-highest text-on-surface px-3 py-1 rounded-lg text-xs whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-sm">
+            WhatsApp ile İletişim
+        </span>
+</a>
+
+
+</body></html>
